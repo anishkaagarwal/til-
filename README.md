@@ -31,6 +31,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Daily log
 <!-- daily:start -->
+- [2026-12-02](daily/2026-12-02.md)
 - [2026-12-01](daily/2026-12-01.md)
 - [2026-11-30](daily/2026-11-30.md)
 - [2026-11-29](daily/2026-11-29.md)
@@ -42,6 +43,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Notes
 <!-- notes:start -->
+- 2026-12-02 - [asyncio.create_task copies ContextVars, so a spawned task can look like it is still inside the tool call](python/2026-12-02-asyncio-create-task-copies-contextvars-so-a-spawned-task-can-look-like-it-is-still-inside-the-tool-call.md) - `python`
 - 2026-12-01 - [Use weakrefs in signal handlers so a finished runner can be garbage collected](python/2026-12-01-use-weakrefs-in-signal-handlers-so-a-finished-runner-can-be-garbage-collected.md) - `python`
 - 2026-11-30 - [A flushed partial audio chunk must keep its own channel count](voice-ai/2026-11-30-a-flushed-partial-audio-chunk-must-keep-its-own-channel-count.md) - `voice-ai`
 - 2026-11-29 - [Reset the resampler on interruption so stale audio doesn't leak into the next reply](voice-ai/2026-11-29-reset-the-resampler-on-interruption-so-stale-audio-doesn-t-leak-into-the-next-reply.md) - `voice-ai`
