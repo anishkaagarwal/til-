@@ -3,6 +3,7 @@
 **Date:** 2026-12-02 · **Topic:** python
 
 ## What I learned
+
 `asyncio.create_task()` runs the new task in a *copy* of the caller's context. If a tool handler sets `IN_CALL` and starts a background task, that task keeps `IN_CALL` set for as long as it lives. The handler's `finally: IN_CALL.reset(token)` only resets the handler's own copy. In pipecat's `LLMWorker` (#7017), this meant frames from such a task were deferred "until the tool call finishes" after it had already finished, so they were never sent.
 
 A ContextVar tells you where a task *came from*, not whether that thing is still happening. The fix in pipecat#7043 stores a per-call token in the var and keeps a set of live tokens on the worker. "Am I inside a call?" becomes "is my token still live?", and `finally` removes the token, which every copy sees. Another way, if a task should not inherit anything, is `asyncio.create_task(coro, context=contextvars.Context())` (Python 3.11+).
@@ -10,6 +11,7 @@ A ContextVar tells you where a task *came from*, not whether that thing is still
 Reviewing the PR also showed that state shared between overlapping async operations needs a counter, not a bool. Its `_flushing` flag was a bool: when two flushes overlapped, the first one to finish cleared it while the second was still waiting, and a later frame got ahead of a frame that was still held.
 
 ## Snippet
+
 ```python
 import asyncio, contextvars
 
@@ -45,7 +47,8 @@ asyncio.run(main())
 ```
 
 ## Source
-- PR I reviewed: https://github.com/pipecat-ai/pipecat/pull/7043
-- Issue: https://github.com/pipecat-ai/pipecat/issues/7017
-- `asyncio.create_task(..., context=)`: https://docs.python.org/3/library/asyncio-task.html#asyncio.create_task
-- Context copying for tasks: https://docs.python.org/3/library/contextvars.html#asyncio-support
+
+- PR I reviewed: <https://github.com/pipecat-ai/pipecat/pull/7043>
+- Issue: <https://github.com/pipecat-ai/pipecat/issues/7017>
+- `asyncio.create_task(..., context=)`: <https://docs.python.org/3/library/asyncio-task.html#asyncio.create_task>
+- Context copying for tasks: <https://docs.python.org/3/library/contextvars.html#asyncio-support>
