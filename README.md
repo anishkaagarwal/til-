@@ -35,6 +35,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Daily log
 <!-- daily:start -->
+- [2026-12-09](daily/2026-12-09.md)
 - [2026-12-08](daily/2026-12-08.md)
 - [2026-12-02](daily/2026-12-02.md)
 - [2026-12-01](daily/2026-12-01.md)
@@ -48,6 +49,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Notes
 <!-- notes:start -->
+- 2026-12-09 - [Parallel tool results must stay together or Mistral rejects the call count](agents/2026-12-09-parallel-tool-results-must-stay-together-or-mistral-rejects-the-call-count.md) - `agents`
 - 2026-12-08 - [An interruption event must not drop the pending user_started_speaking event](voice-ai/2026-12-08-an-interruption-event-must-not-drop-the-pending-user-started-speaking-event.md) - `voice-ai`
 - 2026-12-02 - [asyncio.create_task copies ContextVars, so a spawned task can look like it is still inside the tool call](python/2026-12-02-asyncio-create-task-copies-contextvars-so-a-spawned-task-can-look-like-it-is-still-inside-the-tool-call.md) - `python`
 - 2026-12-01 - [Use weakrefs in signal handlers so a finished runner can be garbage collected](python/2026-12-01-use-weakrefs-in-signal-handlers-so-a-finished-runner-can-be-garbage-collected.md) - `python`
