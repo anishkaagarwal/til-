@@ -1,6 +1,6 @@
 # Open-source log: {{MONTH}}
 
-One line per contribution. Kinds: `issue` · `pr` · `review` · `docs` · `test` · `triage`
+One line per contribution. Kinds: `issue` · `pr` · `review` · `docs` · `test` · `triage` · `answer`
 
 | Date | Repo | Kind | Link | Notes |
 | --- | --- | --- | --- | --- |
