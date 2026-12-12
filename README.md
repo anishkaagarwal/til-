@@ -52,6 +52,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Notes
 <!-- notes:start -->
+- 2026-12-12 - [Two VADs in one pipeline turn one pause into extra STT and LLM calls](voice-ai/2026-12-12-two-vads-in-one-pipeline-turn-one-pause-into-extra-stt-and-llm-calls.md) - `voice-ai`
 - 2026-12-11 - [An interrupted LLM request must cancel its TTFB measurement, not report it](voice-ai/2026-12-11-an-interrupted-llm-request-must-cancel-its-ttfb-measurement-not-report-it.md) - `voice-ai`
 - 2026-12-10 - [A registered adapter must win over default Pydantic serialization on a JSON message bus](agents/2026-12-10-a-registered-adapter-must-win-over-default-pydantic-serialization-on-a-json-message-bus.md) - `agents`
 - 2026-12-09 - [Parallel tool results must stay together or Mistral rejects the call count](agents/2026-12-09-parallel-tool-results-must-stay-together-or-mistral-rejects-the-call-count.md) - `agents`
