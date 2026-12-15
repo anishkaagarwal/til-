@@ -35,6 +35,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Daily log
 <!-- daily:start -->
+- [2026-12-15](daily/2026-12-15.md)
 - [2026-12-14](daily/2026-12-14.md)
 - [2026-12-12](daily/2026-12-12.md)
 - [2026-12-11](daily/2026-12-11.md)
@@ -53,6 +54,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Notes
 <!-- notes:start -->
+- 2026-12-15 - [Reap subprocesses on interrupt: terminate, wait, then kill](python/2026-12-15-reap-subprocesses-on-interrupt-terminate-wait-then-kill.md) - `python`
 - 2026-12-14 - [KV cache size per token for Qwen2.5-1.5B and why PagedAttention](llmops/2026-12-14-kv-cache-size-per-token-for-qwen2-5-1-5b-and-why-pagedattention.md) - `llmops`
 - 2026-12-12 - [Two VADs in one pipeline turn one pause into extra STT and LLM calls](voice-ai/2026-12-12-two-vads-in-one-pipeline-turn-one-pause-into-extra-stt-and-llm-calls.md) - `voice-ai`
 - 2026-12-11 - [An interrupted LLM request must cancel its TTFB measurement, not report it](voice-ai/2026-12-11-an-interrupted-llm-request-must-cancel-its-ttfb-measurement-not-report-it.md) - `voice-ai`
