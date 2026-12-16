@@ -11,11 +11,13 @@ Set-Location $PSScriptRoot
 
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 $marker = '<!-- notes:start -->'
+# Only the marker on a line of its own counts, so README text that mentions it is left alone
+$markerLine = [regex]('(?m)^' + [regex]::Escape($marker) + '(?=[ \t]*\r?$)')
 $readmePath = Join-Path $PSScriptRoot 'README.md'
 $readme = [IO.File]::ReadAllText($readmePath, $utf8)
 # Check before creating anything, so a broken README never leaves an orphan note
-if (-not $readme.Contains($marker)) {
-  throw "README.md is missing the '$marker' marker; no note was created. Restore the marker and rerun."
+if (-not $markerLine.IsMatch($readme)) {
+  throw "README.md has no line that is just '$marker'; no note was created. Restore the marker and rerun."
 }
 
 $date = Get-Date -Format 'yyyy-MM-dd'
@@ -29,7 +31,7 @@ $body = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'TEMPLATE.md'), $utf8).R
 
 # Add to the README list, newest first
 $entry = "- $date - [$Title]($path) - ``$Topic``"
-$readme = $readme.Replace($marker, "$marker`n$entry")
+$readme = $markerLine.Replace($readme, { param($m) "$($m.Value)`n$entry" }, 1)
 [IO.File]::WriteAllText($readmePath, $readme, $utf8)
 
 Write-Host "Created $path. Fill it in, then:"
