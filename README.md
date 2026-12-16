@@ -79,6 +79,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Notes
 <!-- notes:start -->
+- 2026-12-16 - [classifier turn detection must wait for the pending interim STT tail](voice-ai/2026-12-16-classifier-turn-detection-must-wait-for-the-pending-interim-stt-tail.md) - `voice-ai`
 - 2026-12-15 - [Reap subprocesses on interrupt: terminate, wait, then kill](python/2026-12-15-reap-subprocesses-on-interrupt-terminate-wait-then-kill.md) - `python`
 - 2026-12-14 - [KV cache size per token for Qwen2.5-1.5B and why PagedAttention](llmops/2026-12-14-kv-cache-size-per-token-for-qwen2-5-1-5b-and-why-pagedattention.md) - `llmops`
 - 2026-12-12 - [Two VADs in one pipeline turn one pause into extra STT and LLM calls](voice-ai/2026-12-12-two-vads-in-one-pipeline-turn-one-pause-into-extra-stt-and-llm-calls.md) - `voice-ai`
