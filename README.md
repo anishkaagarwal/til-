@@ -18,6 +18,30 @@ Each note is a few lines: what I learned, a snippet if useful, and a link. No es
 | [`oss-log/`](oss-log) | One file per month: issues, PRs, reviews and docs fixes in open-source repos |
 | [`daily/`](daily) | One checklist per day from the morning Slack brief: own-repo task, open-source picks, PR to review, TIL |
 
+## Requirements & setup
+
+- **PowerShell**: Windows PowerShell 5.1 (ships with Windows 10 and 11) or PowerShell 7+. Check with `$PSVersionTable.PSVersion`.
+- **Git**, with push access to your copy of this repo.
+- Nothing to install: both scripts use only what PowerShell ships with.
+
+```powershell
+git clone https://github.com/anishkaagarwal/til-.git
+cd til-
+```
+
+If PowerShell refuses to run the scripts ("running scripts is disabled on this system"), allow local scripts once:
+
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+```
+
+Run the scripts in this order each day:
+
+1. `./today.ps1` first. It creates `daily/<date>.md` from [`daily/TEMPLATE.md`](daily/TEMPLATE.md) and links it under [Daily log](#daily-log). Running it again on the same day changes nothing.
+2. `./new.ps1 <topic> "<title>"` once you have something to write down. It creates the note and links it under [Notes](#notes). `<topic>` must be one of `agents`, `rag`, `voice-ai`, `llmops`, `python`, `cloud`, `dsa`.
+
+Both scripts add their link to `README.md` right after the hidden `daily:start` and `notes:start` HTML comments, so leave those comments in place.
+
 ## Adding a note
 
 ```powershell
@@ -35,6 +59,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Daily log
 <!-- daily:start -->
+- [2026-12-16](daily/2026-12-16.md)
 - [2026-12-15](daily/2026-12-15.md)
 - [2026-12-14](daily/2026-12-14.md)
 - [2026-12-12](daily/2026-12-12.md)
