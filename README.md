@@ -59,6 +59,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Daily log
 <!-- daily:start -->
+- [2026-12-17](daily/2026-12-17.md)
 - [2026-12-16](daily/2026-12-16.md)
 - [2026-12-15](daily/2026-12-15.md)
 - [2026-12-14](daily/2026-12-14.md)
@@ -79,6 +80,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Notes
 <!-- notes:start -->
+- 2026-12-17 - [Close TTS contexts before close_socket to skip the 2s disconnect stall](voice-ai/2026-12-17-close-tts-contexts-before-close-socket-to-skip-the-2s-disconnect-stall.md) - `voice-ai`
 - 2026-12-16 - [classifier turn detection must wait for the pending interim STT tail](voice-ai/2026-12-16-classifier-turn-detection-must-wait-for-the-pending-interim-stt-tail.md) - `voice-ai`
 - 2026-12-15 - [Reap subprocesses on interrupt: terminate, wait, then kill](python/2026-12-15-reap-subprocesses-on-interrupt-terminate-wait-then-kill.md) - `python`
 - 2026-12-14 - [KV cache size per token for Qwen2.5-1.5B and why PagedAttention](llmops/2026-12-14-kv-cache-size-per-token-for-qwen2-5-1-5b-and-why-pagedattention.md) - `llmops`
