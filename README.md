@@ -59,6 +59,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Daily log
 <!-- daily:start -->
+- [2026-12-20](daily/2026-12-20.md)
 - [2026-12-19](daily/2026-12-19.md)
 - [2026-12-17](daily/2026-12-17.md)
 - [2026-12-16](daily/2026-12-16.md)
@@ -81,6 +82,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Notes
 <!-- notes:start -->
+- 2026-12-20 - [Bedrock Converse needs toolConfig when history has tool blocks](llmops/2026-12-20-bedrock-converse-needs-toolconfig-when-history-has-tool-blocks.md) - `llmops`
 - 2026-12-19 - [asyncio wait_for at the deadline can drop a queued item](python/2026-12-19-asyncio-wait-for-at-the-deadline-can-drop-a-queued-item.md) - `python`
 - 2026-12-17 - [Close TTS contexts before close_socket to skip the 2s disconnect stall](voice-ai/2026-12-17-close-tts-contexts-before-close-socket-to-skip-the-2s-disconnect-stall.md) - `voice-ai`
 - 2026-12-16 - [classifier turn detection must wait for the pending interim STT tail](voice-ai/2026-12-16-classifier-turn-detection-must-wait-for-the-pending-interim-stt-tail.md) - `voice-ai`
