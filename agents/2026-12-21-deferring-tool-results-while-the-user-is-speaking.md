@@ -20,5 +20,5 @@ if run_llm and self._user_speaking:
 
 ## Source
 
-- https://github.com/pipecat-ai/pipecat/issues/5823
-- https://github.com/pipecat-ai/pipecat/pull/7391
+- <https://github.com/pipecat-ai/pipecat/issues/5823>
+- <https://github.com/pipecat-ai/pipecat/pull/7391>
