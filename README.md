@@ -84,6 +84,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Notes
 <!-- notes:start -->
+- 2026-12-23 - [Interruption flush drops the frames queued behind the transcript that opened the user turn](agents/2026-12-23-interruption-flush-drops-the-frames-queued-behind-the-transcript-that-opened-the-user-turn.md) - `agents`
 - 2026-12-21 - [Deferring tool results while the user is speaking](agents/2026-12-21-deferring-tool-results-while-the-user-is-speaking.md) - `agents`
 - 2026-12-20 - [Bedrock Converse needs toolConfig when history has tool blocks](llmops/2026-12-20-bedrock-converse-needs-toolconfig-when-history-has-tool-blocks.md) - `llmops`
 - 2026-12-19 - [asyncio wait_for at the deadline can drop a queued item](python/2026-12-19-asyncio-wait-for-at-the-deadline-can-drop-a-queued-item.md) - `python`
