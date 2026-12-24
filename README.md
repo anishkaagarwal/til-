@@ -109,3 +109,8 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 - 2026-11-26 - [Word timestamps for HTTP TTS: speech marks plus a cumulative offset](voice-ai/2026-11-26-word-timestamps-for-http-tts-speech-marks-plus-a-cumulative-offset.md) - `voice-ai`
 - 2026-11-26 - [Nested try/finally so restore runs even if cleanup raises](python/2026-11-26-nested-try-finally-so-restore-runs-even-if-cleanup-raises.md) - `python`
 <!-- notes:end -->
+
+## Author / License
+
+- Author: [Anishka Agarwal](https://github.com/anishkaagarwal)
+- License: [MIT](LICENSE)
