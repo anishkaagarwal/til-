@@ -59,6 +59,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Daily log
 <!-- daily:start -->
+- [2026-12-28](daily/2026-12-28.md)
 - [2026-12-27](daily/2026-12-27.md)
 - [2026-12-24](daily/2026-12-24.md)
 - [2026-12-23](daily/2026-12-23.md)
@@ -87,6 +88,7 @@ This creates `rag/2026-11-24-hybrid-search-beats-pure-vector-search-on-short-que
 
 ## Notes
 <!-- notes:start -->
+- 2026-12-28 - [Resampler held audio vs interruption: which flag wins](voice-ai/2026-12-28-resampler-held-audio-vs-interruption-which-flag-wins.md) - `voice-ai`
 - 2026-12-27 - [Cancelled tool calls: why the model needs 'outcome unknown', not 'cancelled'](agents/2026-12-27-cancelled-tool-calls-why-the-model-needs-outcome-unknown-not-cancelled.md) - `agents`
 - 2026-12-24 - [Stale held-back sample when recreating a TTS audio context](voice-ai/2026-12-24-stale-held-back-sample-when-recreating-a-tts-audio-context.md) - `voice-ai`
 - 2026-12-23 - [Why TTS word timestamps split numbers into digit tokens](voice-ai/2026-12-23-why-tts-word-timestamps-split-numbers-into-digit-tokens.md) - `voice-ai`
